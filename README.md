@@ -1,4 +1,4 @@
-Welcome to my **Git & GitHub Learning Journey**!
+## Welcome to my **Git & GitHub Learning Journey**!
 
 This repository documents my journey of learning **Git and GitHub from beginner to advanced level**. Each folder represents a learning phase where I will explore Git concepts, practice commands, and document my understanding with clear notes and examples.
 
@@ -13,19 +13,32 @@ This repository documents my journey of learning **Git and GitHub from beginner 
 ## Learning Roadmap
 
 Git-Learning-Journey
+
     │
     ├── README (File_info)
+
     ├── Day-01-Git-Introduction
+
     ├── Day-02-First-Repository
+
     ├── Day-03-Commits
+
     ├── Day-04-Undoing-Mistakes
+
     ├── Day-05-Branching
+
     ├── Day-06-Merging
+
     ├── Day-07-GitHub
+
     ├── Day-08-Team-Collaboration
+
     ├── Day-09-Intermediate-Git
+
     ├── Day-10-Advanced-Git
+
     ├── Day-11-Professional-Workflow
+
     └── Day-12-Final-Project
 
 
@@ -45,7 +58,9 @@ Git-Learning-Journey
 ## Final Goal
 
 By the end of this journey, I aim to confidently use Git and GitHub in real-world projects while maintaining professional workflows and best practices.
+
 If you find this repository helpful, feel free to explore it and follow my learning journey!
 
-Thank you for visiting my repository!
+Thank you for visiting my repository!  
+
 Author : Sonu Sharma
