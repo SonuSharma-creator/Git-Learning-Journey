@@ -143,3 +143,74 @@ Initialized empty Git repository in C:/Users/YourName/MyProject/.git/
 ```
 
 > **Note:** After running `git init`, the folder becomes a Git repository and Git starts tracking your project.
+
+
+## What is the `.git` Folder?
+
+The `.git` folder is a hidden directory that is created when we run the `git init` command.
+
+It contains all the information Git needs to manage the repository, such as:
+- Commit history
+- Branch information
+- Configuration settings
+- References
+- Repository metadata
+
+> **Important:** Never delete or modify the `.git` folder manually. Without it, the folder is no longer a Git repository.
+
+---
+
+## Command 4 - `git status`
+
+The `git status` command shows the current state of your Git repository.
+
+It tells you:
+- Which branch you are on.
+- Which files are tracked or untracked.
+- Which files have been modified.
+- Which changes are staged and ready to commit.
+
+### Syntax
+
+```bash
+git status
+```
+
+### Sample Output
+
+```text
+On branch main
+
+Changes not staged for commit:
+  modified: README.md
+
+no changes added to commit
+```
+
+> **Note:** `git status` does not make any changes to your repository. It only displays the current status.
+
+---
+
+## Repository Structure
+
+After running `git init`, your project structure looks like this:
+
+```text
+MyProject/
+│
+├── .git/
+└── README.md
+```
+
+The `.git` folder stores all Git-related data, while your project files remain outside it.
+
+---
+
+## Commands Summary
+
+| Command           |                  Description                   |
+|-------------------|------------------------------------------------|
+| `mkdir MyProject` | Creates a new project folder.                  |
+| `cd MyProject`    | Moves into the project folder.                 |
+| `git init`        | Initializes a new Git repository.              |
+| `git status`      | Displays the current status of the repository. |
