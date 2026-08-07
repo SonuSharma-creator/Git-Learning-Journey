@@ -148,3 +148,71 @@ Repository
     ↓
 git log
 ```
+## 7. `git log --oneline`
+
+Shows commit history in a **short format**.
+
+```bash
+git log --oneline
+```
+
+Example:
+
+```text
+8f32a1 Add Day 03 notes
+4ab721 Add Day 02 notes
+91cd34 Add README
+```
+
+> `git log` = Detailed history
+> `git log --oneline` = Short history
+
+---
+
+## 8. `git show`
+
+Used to see the **details of a specific commit**.
+
+```bash
+git show <commit-id>
+```
+
+Example:
+
+```bash
+git show 8f32a1
+```
+
+It shows the changes made in that commit.
+
+---
+
+## 9. Git Working Flow
+
+Git has three main areas:
+
+```text
+Working Directory
+       ↓
+   git add
+       ↓
+Staging Area
+       ↓
+  git commit
+       ↓
+Repository
+```
+
+* **Working Directory** → Where we make changes.
+* **Staging Area** → Changes prepared for commit.
+* **Repository** → Committed changes are stored.
+
+### Commands
+
+```bash
+git add .
+git commit -m "Add Day 03 notes"
+```
+
+> `git add` → Working Directory → Staging Area
+> `git commit` → Staging Area → Repository
