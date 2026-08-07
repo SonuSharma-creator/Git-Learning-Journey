@@ -216,3 +216,60 @@ git commit -m "Add Day 03 notes"
 
 > `git add` → Working Directory → Staging Area
 > `git commit` → Staging Area → Repository
+
+## 10. Save Multiple Changes in Separate Commits
+
+Multiple changes can be saved in **separate commits**.
+
+Example:
+
+```bash
+git add login.html
+git commit -m "Add login page"
+
+git add dashboard.html
+git commit -m "Add dashboard"
+```
+
+Each commit represents a **specific change**.
+
+> One commit = One logical change
+
+---
+
+## 11. Modify a File After Commit
+
+After making a commit, if we modify a file, Git will show it as a **modified file**.
+
+Check the status using:
+
+```bash
+git status
+```
+
+Example:
+
+```text
+modified: README.md
+```
+
+Then stage and commit the new changes:
+
+```bash
+git add README.md
+git commit -m "Update README"
+```
+
+### Flow
+
+```text
+Commit
+   ↓
+Modify File
+   ↓
+git status
+   ↓
+git add
+   ↓
+git commit
+```
