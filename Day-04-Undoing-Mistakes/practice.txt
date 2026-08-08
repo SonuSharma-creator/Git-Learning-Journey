@@ -1,0 +1,6 @@
+TOPIC LEARNED TODAY : 
+
+1. Git restore → Used to remove the changes made in a file before staging.
+2. Git restore --staged → Used to remove a file from the staging area.
+3. Git reset → Used to move files/commits back from the staging area or undo commits      depending on how it is used.
+4. Git revert → Used to undo a commit by creating a **new commit**.
