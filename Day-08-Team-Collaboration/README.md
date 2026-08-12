@@ -150,3 +150,32 @@ Merge
 
 In team projects, developers usually **do not work directly on `main`**. They create a separate branch, push their work, create a Pull Request, get it reviewed, and then merge it into `main`.
 
+==================== Completed Todays Learning WorkFlow =====================
+
+              main
+              ↓
+              Create feature branch
+              ↓
+              feature-login
+              ↓
+              Make changes
+              ↓
+              git add
+              ↓
+              git commit
+              ↓
+              git push
+              ↓
+              Create Pull Request
+              ↓
+              Code Review
+              ↓
+              Approve
+              ↓
+              Merge into main
+              ↓
+              git switch main
+              ↓
+              git pull
+              ↓
+              Delete feature branch
