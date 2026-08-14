@@ -1,1 +1,2 @@
 Learning Git Stash
+Second line for apply demo in stash-practice.txt file
