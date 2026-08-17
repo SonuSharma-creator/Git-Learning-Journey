@@ -59,7 +59,7 @@ The login page is divided into reusable sections.
 - Background image
 
 
-### Right Login Section work in process
+### Right Login Section 
 
 - Login title
 - Email field

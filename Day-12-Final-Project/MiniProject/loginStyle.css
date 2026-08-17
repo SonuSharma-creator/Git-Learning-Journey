@@ -29,7 +29,7 @@ body {
 .left-panel{
     width:48%;
     position:relative;
-    background:url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80.jpg")center/cover;
+    background:url("bgImage.jpg")center/cover;
 }
 
 
@@ -115,4 +115,154 @@ body {
     background:rgba(255,255,255,.08);
 }
 
+.right-panel{
+    width:52%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+    background: #ffffff;
+}
 
+.form-box{
+    width:100%;
+    max-width:420px;
+}
+
+.form-box h2{
+    font-size: 2.8rem;
+    margin-bottom:4px;
+}
+
+.form-box p{
+    color:#666;
+    margin-bottom:35px;
+}
+
+label{
+    display:block;
+    font-weight:600;
+    margin-bottom:8px;
+}
+
+.input-box{
+    display:flex;
+    align-items:center;
+    border:2px solid #737171;
+    border-radius:12px;
+    padding:15px;
+    margin-bottom:22px;
+}
+
+.input-box input{
+    border:none;
+    outline:none;
+    flex:1;
+    margin-left:12px;
+    font-size:15px;  
+}
+
+.input-box i{
+    color:#1f1e1e;
+}
+
+.eye{
+    cursor:pointer;
+}  
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:28px;
+    font-size:14px;
+}
+
+.remember{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.options a{
+    text-decoration:none;
+    color:#361be3;
+}
+
+.login-btn{
+    width:100%;
+    padding:17px;
+    border:none;
+    border-radius:14px;
+    background:linear-gradient(90deg,#ea8117,#7a4dff);
+    color:white;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 12px 30px rgba(90,63,255,.35);
+}
+
+.divider{
+    text-align:center;
+    margin:35px 0;
+    position:relative;
+    color:#888;
+}
+
+.social{
+    display:flex;
+    gap:12px;
+}
+
+.social button{
+    flex:1;
+    padding:14px;
+    border:1.7px solid #ddd;
+    border-radius:12px;
+    background:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.social button:hover{
+    border-color:#afaba2;
+}
+
+.signup{
+    text-align:center;
+    margin-top:35px;
+}
+
+.signup a{
+    color:#4328f2;
+    text-decoration:none;
+    font-weight:600;
+}
+
+
+@media(max-width:900px){
+
+    .container{
+        flex-direction:column;
+        height:auto;
+    }
+
+    .left-panel{
+        width:100%;
+        min-height:320px;
+    }
+
+    .right-panel{
+        width:100%;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+}
